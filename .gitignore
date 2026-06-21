@@ -1,3 +1,4 @@
 __pycache__/
 *.pyc
-feeds/          # generated; CI rebuilds and deploys to Pages
+# feeds/ is generated; CI rebuilds and deploys it to Pages
+feeds/
