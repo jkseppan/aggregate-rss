@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Star Trek: Deep Space Nine S3 — Podcast Walkthrough</title>
-<link>http://localhost:8000/ds9-s3.xml</link>
+<link>https://jkseppan.github.io/aggregate-rss/feeds/ds9-s3.xml</link>
 <description>Every podcast's episode-by-episode coverage of Star Trek: Deep Space Nine season 3, interleaved: all takes on episode 1, then episode 2, and so on.</description>
 <language>en</language>
 <itunes:explicit>true</itunes:explicit>

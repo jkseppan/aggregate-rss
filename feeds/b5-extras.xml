@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Babylon 5 — Extras (recaps &amp; interviews)</title>
-<link>http://localhost:8000/b5-sextras.xml</link>
+<link>https://jkseppan.github.io/aggregate-rss/feeds/b5-sextras.xml</link>
 <description>Every podcast's episode-by-episode coverage of Babylon 5 season extras, interleaved: all takes on episode 1, then episode 2, and so on.</description>
 <language>en</language>
 <itunes:explicit>true</itunes:explicit>
