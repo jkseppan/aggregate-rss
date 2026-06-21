@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+feeds/          # generated; CI rebuilds and deploys to Pages
